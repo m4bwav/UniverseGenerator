@@ -30,6 +30,7 @@ How to keep it: one fact in one place, each file with front matter and a `stale_
 | [sources/2026-10-02-engine-assets-and-libraries.md](sources/2026-10-02-engine-assets-and-libraries.md) | comparing with Unity, OpenUPM, Godot, Unreal and library rivals |
 | [sources/2026-10-02-new-tools-papers-and-talks.md](sources/2026-10-02-new-tools-papers-and-talks.md) | looking for prior art from 2020 to 2026, or the exoplanet one-line rules |
 | [sources/2026-10-02-writers-and-gm-tools.md](sources/2026-10-02-writers-and-gm-tools.md) | designing text, exports or the lab page for writers and game masters |
+| [sources/2026-12-14-planet-looks-thread.md](sources/2026-12-14-planet-looks-thread.md) | designing sky-view or any rendering hint for a planet: haze, scale height from planet data, biome spreading on a planet grid |
 | [../ai-docs/notes/2026-10-02-galaxy-generator-improvement-ideas.md](../ai-docs/notes/2026-10-02-galaxy-generator-improvement-ideas.md) | the first research pass: games, libraries, astronomy, the planet and universe levels, API rules |
 | [../ai-docs/notes/2026-10-02-galaxy-generator-library-or-web-tool.md](../ai-docs/notes/2026-10-02-galaxy-generator-library-or-web-tool.md) | why a web page as well as a library, and generator-site traffic |
 | [../ai-docs/notes/2026-10-02-galaxy-stage0-survey-and-capture.md](../ai-docs/notes/2026-10-02-galaxy-stage0-survey-and-capture.md) | what the game's generator really does, the legacy capture and its statistics |
